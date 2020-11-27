@@ -1,11 +1,22 @@
+### Report a problem or mistake on this page
+
+    Please @Wilhelm and comment directly on the issue from the following:
+
+    - A link, button or video is not working
+    - It has a spelling mistake
+    - Information is missing
+    - Information is outdated or wrong
+    - I can't find what I'm looking for
+    - Other issue not in this list
+
 # See also
-## [Create Your Own Reality (Exhibition)](https://github.com/wilhelmli/wilhelmli.github.io/wiki/Create-Your-Own-Reality)
+### [Create Your Own Reality (Exhibition)](https://github.com/wilhelmli/wilhelmli.github.io/wiki/Create-Your-Own-Reality)
 An interactive art show during September 20th to 30th of 2019 at the University of Victoria, Canada
 
-## [HALT CREATION](https://github.com/wilhelmli/wilhelmli.github.io/wiki/HALT-CREATION)
+### [HALT CREATION](https://github.com/wilhelmli/wilhelmli.github.io/wiki/HALT-CREATION)
 A futurism fashion apparel based in British Columbia, Canada. 
 
-## [Li Haojiang](https://github.com/wilhelmli/wilhelmli.github.io/wiki)
+### [Li Haojiang](https://github.com/wilhelmli/wilhelmli.github.io/wiki)
 Chinese industrial designer, entrepreneur, and artist
 
 ***
