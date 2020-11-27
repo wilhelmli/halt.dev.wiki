@@ -8,4 +8,6 @@ A futurism fashion apparel based in British Columbia, Canada.
 ## [Li Haojiang](https://github.com/wilhelmli/wilhelmli.github.io/wiki)
 Chinese industrial designer, entrepreneur, and artist
 
-# [Back to Home](https://github.com/wilhelmli/haltdev/wiki)
+***
+
+[**Back to Home**](https://github.com/wilhelmli/haltdev/wiki)
