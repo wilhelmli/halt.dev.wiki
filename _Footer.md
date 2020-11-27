@@ -1,6 +1,6 @@
 ### Report a problem or mistake on this page
 
-    Please [@Wilhelm](mailto:wilhelm.li@yahoo.com) and comment directly on the issue from the following:
+    Please email Wilhelm at wilhelm.li@yahoo.com and comment directly on the issue from the following:
 
     - A link, button or video is not working
     - It has a spelling mistake
