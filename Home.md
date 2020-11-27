@@ -7,4 +7,6 @@ Everything about HALT CREATION. This wiki page maintains a list of Resources and
 
 ## Resources
 [Workplace template via Notion](https://www.notion.so/wilhelmli/Workplace-template-2a1063ec6084404d8d9abf402b54a202)
+
+[Productivity Tools](https://github.com/wilhelmli/haltdev/wiki/Productivity-Tools)
 ***
