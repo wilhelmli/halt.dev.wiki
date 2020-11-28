@@ -16,7 +16,7 @@ Consumer products, Consulting
 
 **Founder**
 
-Haojiang Li
+[Haojiang Li](https://github.com/wilhelmli/wilhelmli.github.io/wiki)
 
 **Headquarter**
 
