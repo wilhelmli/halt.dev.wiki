@@ -1,4 +1,10 @@
-Everything about [HALT CREATION](https://halt.dev). This wiki page maintains a list of Resources and Manuals. HALT CREATION is a design and manufacturing consulting company. Our mission is to redefine standard procedures of product development cycle. All resources are open sourced under the MIT license.
+# HALT CREATION
+
+Developed by [Haojiang Li](https://github.com/wilhelmli/wilhelmli.github.io/wiki), HALT CREATION was a 3-year [futurism](https://en.wikipedia.org/wiki/Futurism) [fashion](https://en.wikipedia.org/wiki/Fashion) apparel project. The brand is now incorporated as HALT CREATION TECHNOLOGY CORP. based in [Vancouver](https://en.wikipedia.org/wiki/Vancouver), [British Columbia, Canada](https://en.wikipedia.org/wiki/British_Columbia). HALT CREATION started off as Li's hobby project back in university. With no clear outline of the brand’s direction, audience, it was Li's exploration of design relates to his personal interests and experience.
+
+<a href="https://halt.dev"><img align="" width="220" alt="Archive of HALT CREATION from 2018 to 2020" title="HALT CREATION" src="https://raw.githubusercontent.com/wilhelmli/haltdev/master/Wiki/Archive-HALT-CREATION.jpg"></a>
+
+This wiki page maintains a list of Resources and Manuals. HALT CREATION is a design and manufacturing consulting company. Our mission is to redefine standard procedures of product development cycle. All resources are open sourced under the MIT license.
 
 ## Documentations
 ### [1.0 Operations](https://github.com/wilhelmli/haltdev/wiki/1.0-Operations)
