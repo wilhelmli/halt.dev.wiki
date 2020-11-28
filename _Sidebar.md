@@ -32,7 +32,7 @@ Clothing, accessories, design and manufacturing consulting
 
 **Duration**
 
-Summer 2018 - 
+Summer 2018 - Present
 
 **Website**
 halt.dev
