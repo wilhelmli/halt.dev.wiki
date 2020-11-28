@@ -1,3 +1,7 @@
+### About HALT CREATION
+
+[HALT CREATION](https://halt.dev) is a design and manufacturing consulting company. Our mission is to redefine standard procedures of product development cycle. All resources are open sourced under the MIT license. 
+
 ### Report a problem or mistake on this page
 
     Please email Wilhelm at wilhelm.li@yahoo.com and comment directly on the issue from the following:
