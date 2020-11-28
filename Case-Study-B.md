@@ -1,6 +1,6 @@
-# Case Study B
-## Overview
-||Client B|
+# Case Study B 案例B
+## Overview 概观
+||Client B 客户B|
 |-|-|
 |**Profile**<br>档案|Client B is a 3-year old eCommerce company in cycling wear. The company is looking to make the transition from drop-shipping model to white label apparel retail.<br>客户B是一家有三年经营历史的骑行服饰电商。该客户正在筹划转换当前代销的运营模式来开发自主品牌。|
 |**Objectives**<br>摘要|Designing and project managing a Cycling apparel collection. The collection is expected to be launched in Spring 2021. Since client B does not have a centralized project management platform, a custom template has been created to facilitate communication.<br>在设计新产品的同时，管理其团队以促进发展。该系列预计2021年春季开售。因为客户B并没有成熟的团队管理体系，目前已创建一个自定义管理模板以方便沟通。|
