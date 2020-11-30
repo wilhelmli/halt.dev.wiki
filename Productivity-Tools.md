@@ -2,7 +2,7 @@
 This documentation maintains a list of tools for daily operations and design.
 
 # 1.0 Internal Operations
-Tools used to keep track business operations.
+Tools used to keep track of business operations.
 
 ## 1.1 Communication
 
