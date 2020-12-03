@@ -1,3 +1,7 @@
+# Resources
+
+[Keynotes of KICKOFF MEETING - GDT](https://github.com/wilhelmli/haltdev/raw/master/Keynotes/KM%20-%20GDT.pdf)
+
 # 常见疑问
 
 <a href="https://willi.uk"><img align="" width="200" alt="HALT CREATION" title="HALT CREATION" src="https://raw.githubusercontent.com/wilhelmli/wilhelmli.github.io/master/assets/images/index-meta.jpg"></a>
