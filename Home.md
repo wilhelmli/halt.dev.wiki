@@ -5,6 +5,11 @@ Developed by [Haojiang Li](https://github.com/wilhelmli/wilhelmli.github.io/wiki
 This wiki page maintains a list of Resources and Manuals. HALT CREATION is a design and manufacturing consulting company. Our mission is to redefine standard procedures of product development cycle. All resources are open sourced under the MIT license.
 
 ## Documentations
+
+### Alibaba GDT Application
+
+- [FAQs of HALT's Agenta on Alibaba GDT](https://github.com/wilhelmli/haltdev/wiki/FAQs-Alibaba-GDT21)
+
 ### [1.0 Operations](https://github.com/wilhelmli/haltdev/wiki/1.0-Operations)
 
 - [1.1 Structure 运营结构](https://github.com/wilhelmli/haltdev/wiki/1.1-Structure)
@@ -32,6 +37,8 @@ This wiki page maintains a list of Resources and Manuals. HALT CREATION is a des
 - [3.5 Additional Techniques](https://github.com/wilhelmli/haltdev/wiki/3.5-Additional-Techniques)
 
 ## Resources
+
+[Keynotes of KICKOFF MEETING - GDT](https://github.com/wilhelmli/haltdev/raw/master/Keynotes/KM%20-%20GDT.pdf)
 
 [Brand Assets](https://halt.dev/BrandAssets.html)
 
