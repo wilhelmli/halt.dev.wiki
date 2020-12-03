@@ -1,9 +1,17 @@
+# 常见疑问
 
+<a href="https://willi.uk"><img align="" width="200" alt="HALT CREATION" title="HALT CREATION" src="https://raw.githubusercontent.com/wilhelmli/wilhelmli.github.io/master/assets/images/index-meta.jpg"></a>
 
+### Wilhelm Haojiang Li 李镐江是谁？
 
+<a href="https://willi.uk"><img align="right" width="150" title="Li in 2020." src="https://raw.githubusercontent.com/wilhelmli/wilhelmli.github.io/master/assets/images/wilhelm.png"></a>
 
+[查看李镐江的个人wiki](https://github.com/wilhelmli/wilhelmli.github.io/wiki)
 
-# Popular FAQs 常见疑问
+[查看李镐江的GDT申请表格（个人CV & 项目申请陈述)](https://github.com/wilhelmli/wilhelmli.github.io/wiki/Form_%E9%98%BF%E9%87%8C%E5%B7%B4%E5%B7%B4GDT)
+
+### HALT是什么？能吃吗？
+[HALT CREATION TECHNOLOGY CORP.](https://halt.dev) 是一家基于加拿大的产品设计以及开发的咨询公司。
 
 ### HALT的盈利方式是什么？
 目前建立的开源运营结构主要用信息差和资源差以获得收益。主要业务为设计以及生产咨询和产品设计。
