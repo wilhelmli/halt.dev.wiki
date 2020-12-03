@@ -1,6 +1,6 @@
 ### Report a problem or mistake on this page
 
-    Please email at info@halt.dev and comment directly on the issue from the following:
+    Please email to info@halt.dev and comment directly on the issue from the following:
 
     - A link, button or video is not working
     - It has a spelling mistake
