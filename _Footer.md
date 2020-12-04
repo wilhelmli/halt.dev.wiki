@@ -22,5 +22,3 @@ Chinese industrial designer, entrepreneur, and artist
 ***
 
 ## [**Back to Home**](https://github.com/wilhelmli/haltdev/wiki)
-
-<a href="https://halt.dev"><img align="" width="220" alt="Archive of HALT CREATION from 2018 to 2020" title="HALT CREATION" src="https://raw.githubusercontent.com/wilhelmli/haltdev/master/Wiki/Archive-HALT-CREATION.jpg"></a>
