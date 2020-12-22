@@ -4,12 +4,6 @@ Why Open Source learning? Check out [this article](https://opensource.guide/how-
 
 ## Documentations
 
-### Alibaba GDT Application
-
-[G1.1 Getting Started](https://github.com/wilhelmli/haltdev/wiki/G1.1-Getting-started)
-
-[FAQs of HALT's Agenta on Alibaba GDT](https://github.com/wilhelmli/haltdev/wiki/FAQs-Alibaba-GDT21)
-
 ### [1.0 Operations](https://github.com/wilhelmli/haltdev/wiki/1.0-Operations)
 
 - [1.1 Structure 运营结构](https://github.com/wilhelmli/haltdev/wiki/1.1-Structure)
