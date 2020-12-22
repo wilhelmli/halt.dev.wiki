@@ -10,6 +10,8 @@ Why Open Source learning? Check out [this article](https://opensource.guide/how-
 
 - [1.2 Connectivity For Remote Working](https://github.com/wilhelmli/haltdev/wiki/Connectivity-For-Remote-Working)
 
+- [1.3 Setting Up Basic Infrastructure](https://github.com/wilhelmli/haltdev/wiki/1.3-Setting-Up-Basic-Infrastructure)
+
 ### [2.0 Consulting Service](https://github.com/wilhelmli/haltdev/wiki/2.0-Consulting-Service)
 
 - [Case Study A](https://github.com/wilhelmli/haltdev/wiki/Case-Study-A)
