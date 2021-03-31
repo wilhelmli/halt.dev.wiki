@@ -12,7 +12,7 @@ Consumer products, Consulting
 
 **Founded** 
 
-2018; 2 years ago in Victoria, Canada
+2018，in Victoria, Canada
 
 **Founder**
 
